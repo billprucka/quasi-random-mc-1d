@@ -1,0 +1,10 @@
+problem 51 1 1 2
+groups     1  0
+mesh       10 100 0.0
+region     1  1  0.0  10
+material   1  diff_ascii.txt  51 1 0
+beam       1.0 0.0 1.0
+spectrum   1.0
+wgt_win    0  3.0
+sn  0  0  32 1000  1.0e-5 1 100  1.0e-4 0 sn
+p1  0  0  2 0 0 100  1.0e-4   16  p1_2

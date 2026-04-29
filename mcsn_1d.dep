@@ -1,0 +1,27 @@
+# Microsoft Developer Studio Generated Dependency File, included by mcsn_1d.mak
+
+.\mcsn_1d.cpp : \
+	".\array.cpp"\
+	".\array.h"\
+	".\beam.cpp"\
+	".\beam.h"\
+	".\diffusion_eq_1d.cpp"\
+	".\discrete_pdf.cpp"\
+	".\discrete_pdf.h"\
+	".\legendrepolynomial.cpp"\
+	".\material.cpp"\
+	".\mc_problem_1d.cpp"\
+	".\ordinate.cpp"\
+	".\ordinate.h"\
+	".\ordinate_1d.cpp"\
+	".\p1_solver_1d.cpp"\
+	".\particle.cpp"\
+	".\particle.h"\
+	".\qd_problem_1d.cpp"\
+	".\region_1d.cpp"\
+	".\sn_solver_1d.cpp"\
+	".\sp3_solver_1d.cpp"\
+	".\transport_problem_1d.cpp"\
+	".\tri_diag_system.cpp"\
+	".\voxel_mesh_1d.cpp"\
+	

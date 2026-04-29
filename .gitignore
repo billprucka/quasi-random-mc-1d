@@ -1,0 +1,12 @@
+# Visual Studio binary/cache files
+*.ncb
+*.opt
+
+# Build output
+Debug/
+Release/
+
+# Compiled binaries
+*.exe
+*.obj
+*.pdb

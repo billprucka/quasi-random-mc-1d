@@ -1,0 +1,68 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: mcsn-lib - Win32 Debug--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "c:\windows\TEMP\RSP1203.TMP" with contents
+[
+/nologo /MLd /W3 /Gm /GX /ZI /Od /D "WIN32" /D "_DEBUG" /D "_CONSOLE" /D "_MBCS" /Fp"Debug/mcsn-lib.pch" /YX /Fo"Debug/" /Fd"Debug/" /FD /GZ /c 
+"C:\Windows\Desktop\Transport\mcsn-lib.cpp"
+]
+Creating command line "cl.exe @c:\windows\TEMP\RSP1203.TMP" 
+Creating temporary file "c:\windows\TEMP\RSP1204.TMP" with contents
+[
+kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /nologo /subsystem:console /incremental:yes /pdb:"Debug/mcsn-lib.pdb" /debug /machine:I386 /out:"Debug/mcsn-lib.exe" /pdbtype:sept 
+".\Debug\mcsn-lib.obj"
+]
+Creating command line "link.exe @c:\windows\TEMP\RSP1204.TMP"
+<h3>Output Window</h3>
+Compiling...
+mcsn-lib.cpp
+c:\windows\desktop\transport\legendrepolynomial.cpp(99) : error C2065: 'max' : undeclared identifier
+c:\windows\desktop\transport\legendrepolynomial.cpp(100) : error C2065: 'min' : undeclared identifier
+c:\windows\desktop\transport\legendrepolynomial.cpp(135) : error C2065: 'sprng' : undeclared identifier
+c:\windows\desktop\transport\legendrepolynomial.cpp(135) : error C2065: 'stream' : undeclared identifier
+c:\windows\desktop\transport\voxel_mesh_1d.cpp(94) : error C2065: 'NCOL' : undeclared identifier
+c:\windows\desktop\transport\transport_problem_1d.cpp(91) : error C2065: 'Ordinate_1D' : undeclared identifier
+c:\windows\desktop\transport\transport_problem_1d.cpp(91) : error C2146: syntax error : missing ';' before identifier 'beam_dir'
+c:\windows\desktop\transport\transport_problem_1d.cpp(91) : error C2065: 'beam_dir' : undeclared identifier
+c:\windows\desktop\transport\transport_problem_1d.cpp(95) : error C2228: left of '.init' must have class/struct/union type
+c:\windows\desktop\transport\transport_problem_1d.cpp(97) : error C2228: left of '.legendre' must have class/struct/union type
+c:\windows\desktop\transport\mcsn-lib.cpp(13) : error C2373: 'max' : redefinition; different type modifiers
+c:\windows\desktop\transport\mcsn-lib.cpp(14) : error C2373: 'min' : redefinition; different type modifiers
+c:\windows\desktop\transport\mcsn-lib.cpp(28) : error C2059: syntax error : '='
+c:\windows\desktop\transport\mcsn-lib.cpp(139) : error C2011: 'Particle' : 'class' type redefinition
+c:\windows\desktop\transport\mcsn-lib.cpp(158) : error C2440: 'static_cast' : cannot convert from 'class Particle' to 'class Ray'
+        No constructor could take the source type, or constructor overload resolution was ambiguous
+c:\windows\desktop\transport\mcsn-lib.cpp(159) : error C2248: 'energy' : cannot access private member declared in class 'Particle'
+        c:\windows\desktop\transport\particle.h(32) : see declaration of 'energy'
+c:\windows\desktop\transport\mcsn-lib.cpp(159) : error C2039: 'num_collisions' : is not a member of 'Particle'
+        c:\windows\desktop\transport\particle.h(4) : see declaration of 'Particle'
+c:\windows\desktop\transport\mcsn-lib.cpp(159) : error C2248: 'weight' : cannot access private member declared in class 'Particle'
+        c:\windows\desktop\transport\particle.h(29) : see declaration of 'weight'
+c:\windows\desktop\transport\mcsn-lib.cpp(437) : error C2143: syntax error : missing ';' before '*'
+        c:\windows\desktop\transport\mcsn-lib.cpp(442) : see reference to class template instantiation 'Region<RAY_TYPE,MESH_TYPE>' being compiled
+c:\windows\desktop\transport\mcsn-lib.cpp(437) : error C2501: 'Mesh' : missing storage-class or type specifiers
+        c:\windows\desktop\transport\mcsn-lib.cpp(442) : see reference to class template instantiation 'Region<RAY_TYPE,MESH_TYPE>' being compiled
+c:\windows\desktop\transport\mcsn-lib.cpp(437) : error C2501: 'tally_mesh' : missing storage-class or type specifiers
+        c:\windows\desktop\transport\mcsn-lib.cpp(442) : see reference to class template instantiation 'Region<RAY_TYPE,MESH_TYPE>' being compiled
+c:\windows\desktop\transport\mcsn-lib.cpp(439) : error C2143: syntax error : missing ';' before '<'
+        c:\windows\desktop\transport\mcsn-lib.cpp(442) : see reference to class template instantiation 'Region<RAY_TYPE,MESH_TYPE>' being compiled
+c:\windows\desktop\transport\mcsn-lib.cpp(439) : error C2501: 'Mesh' : missing storage-class or type specifiers
+        c:\windows\desktop\transport\mcsn-lib.cpp(442) : see reference to class template instantiation 'Region<RAY_TYPE,MESH_TYPE>' being compiled
+c:\windows\desktop\transport\mcsn-lib.cpp(439) : error C2059: syntax error : '<'
+        c:\windows\desktop\transport\mcsn-lib.cpp(442) : see reference to class template instantiation 'Region<RAY_TYPE,MESH_TYPE>' being compiled
+c:\windows\desktop\transport\mcsn-lib.cpp(439) : error C2238: unexpected token(s) preceding ';'
+        c:\windows\desktop\transport\mcsn-lib.cpp(442) : see reference to class template instantiation 'Region<RAY_TYPE,MESH_TYPE>' being compiled
+Error executing cl.exe.
+
+
+
+<h3>Results</h3>
+mcsn-lib.exe - 25 error(s), 0 warning(s)
+</pre>
+</body>
+</html>
